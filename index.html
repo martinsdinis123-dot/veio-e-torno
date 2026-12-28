@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Veio &amp; Torno, oficina de madeira</title><meta name="description" content="Oficina de torno de madeira: caixas, taças, gravações e peças personalizadas feitas à mão em Portugal."><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="css/style.css"></head><body>
+<nav><b>Veio &amp; Torno</b><a href="#inicio">Início</a><a href="#galeria">Galeria</a><a href="#criar">Criar a minha peça</a><a href="#sobre">Sobre mim</a><a href="#contactos">Contactos</a></nav>
+<section id="inicio"><h1>Da madeira nasce uma peça. Das tuas ideias nasce algo único.</h1><p>Trabalho artesanal em madeira, criado à mão, peça por peça. Personaliza a tua ideia e transforma-a numa criação única.</p><a class="btn" href="#criar">Criar a minha peça</a><a class="btn alt" href="#galeria">Ver os meus trabalhos</a></section>
+
+<section id="criar"><h2>Cria a tua peça</h2><div id="modes"><button type="button" data-m="peca"><b>Escolhe uma peça</b></button><button type="button" data-m="raiz"><b>Cria de raiz</b></button><button type="button" data-m="ideia"><b>Tenho uma ideia</b></button></div><div id="steps"></div><div id="prods"></div><div class="two"><div id="stage" aria-label="Pré-visualização 3D: arrasta para rodar"></div>
+<div><div id="opts"></div><button type="button" id="next">Seguinte</button><button type="button" class="alt" id="asis">Pedir assim</button><p id="note"></p><button class="alt" id="save">Guardar configuração</button>
+<h3>Pedir orçamento</h3><form id="order"><label>Nome<input name="nome" required></label><label>Email<input name="email" type="email" required></label><label>Telefone (opcional)<input name="tel"></label><label>Observações ou pedidos especiais (ex.: escultura manual, sujeita a avaliação)<textarea name="obs"></textarea></label><label>Fotografias ou desenhos (até 3)<input type="file" name="fotos" accept="image/*" multiple></label><label><input type="checkbox" required> Aceito que os meus dados sejam usados para responder a este pedido (<a href="privacidade.html" style="color:inherit">privacidade</a>)</label><button>Enviar a minha ideia</button></form><p id="msg" role="status"></p></div></div></section>
+
+<section id="galeria"><h2>Os meus trabalhos</h2><select id="filter"></select><p id="empty">As primeiras peças serão publicadas em breve.</p><div class="grid" id="works"></div></section>
+<dialog id="dlg"><div id="detail"></div><form method="dialog"><button>Fechar</button></form></dialog>
+<section id="sobre"><h2>Sobre mim</h2><p id="about"></p></section>
+<section id="contactos"><h2>Contactos</h2><div id="contacts"></div><form id="contact"><label>A tua mensagem<textarea required></textarea></label><button>Enviar por email</button></form><a class="btn" href="#criar">Pedir uma peça personalizada</a><p><a href="#admin" id="adm" style="color:inherit">Área da oficina</a></p></section>
+
+<section id="admin" hidden><h2>Área da oficina</h2><form id="login"><label>Email<input name="mail" type="email" required autocomplete="username"></label><label>Palavra-passe<input name="pass" type="password" required autocomplete="current-password"></label><button>Entrar</button></form><p id="loginmsg" role="status"></p><div id="panel" hidden><button type="button" id="logout">Sair</button><div class="two"><form id="cfg"></form><form id="work"><h3>Peça da galeria</h3></form></div><h3>Pedidos de orçamento</h3><div id="orders"></div></div></section>
+
+<form name="pedido" data-netlify="true" hidden><input name="nome"><input name="email"><input name="resumo"></form>
+<script src="js/vendor/three.min.js"></script>
+<script src="js/vendor/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/backend.js"></script>
+<script src="js/app.js"></script>
+</body></html>
